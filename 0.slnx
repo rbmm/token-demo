@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Release" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="TokenDemo\TokenDemo.vcxproj" Id="113BD65E-900a-6F80-3397-13D7BF72F404" />
+</Solution>
